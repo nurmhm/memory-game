@@ -1,0 +1,40 @@
+# See https://help.github.com/en/articles/ignoring-files# for more information about ignoring files.
+
+# dependencies
+/node_modules
+.next
+
+# testing
+/coverage
+
+# production
+/out
+
+# misc
+.DS_Store
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# debugging information files, logs and typescript map files
+*.log
+*.d.ts
+*.tsbuildinfo
+*.map
+
+# runtime data
+pids
+redis-desktop-manager.json
+db.json
+localstorage-development.json
+
+# OS files
+.DS_Store
+.AppleDouble
+.AppleDesktopServiceStub
+.Python
+.thumbs.db
+.icon?
+.env
